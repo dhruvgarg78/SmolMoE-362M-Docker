@@ -1,0 +1,11 @@
+server/app/weights/
+**/*.pt
+**/*.pth
+**/*.safetensors
+**/__pycache__/
+**/*.pyc
+.git
+.vscode
+.idea
+.DS_Store
+Thumbs.db
