@@ -1,4 +1,4 @@
-# **SmolMoE-864×30 (Top-2 MoE, RoPE, MLHA) — README**
+# **SmolMoE-864×30 (Top-2 MoE, RoPE, MLHA)**
 
 A compact Mixture-of-Experts (MoE) language model designed to demonstrate architecture design, rigorous parameter accounting, and Dockerized client–server serving.
 
