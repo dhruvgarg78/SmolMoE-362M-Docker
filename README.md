@@ -170,7 +170,7 @@ Assignment 14/
    ├─ app/
    │  ├─ server.py
    │  └─ weights/
-   │     └─ model.pt          (~4.34 GB)
+   │     └─ model.pt          (~4.34 GB added to .gitignore)
    └─ model/
       ├─ __init__.py
       ├─ config.py
